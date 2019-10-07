@@ -3,6 +3,7 @@ Benötigt werden JSON Speicher für
 * Bestellungen
 * Logs
 * User (not done yet)
+* Essensplan
 * Bilder -> base64 json
 
 ## Bestellungen
