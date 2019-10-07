@@ -26,32 +26,44 @@ Die Struktur ist so aufgebaut das "Day" ein Array ist, wo alle Wochentage einget
 ## Logs
 ```
 {
-   "title":"log",
-   "orderlog":[
+  "title": "log",
+  "orderlog": {
+    "week": [
       {
-         "date":"2019-10-07T13:49:45.780Z",
-         "name":{
-            "firstname":"vorname",
-            "lastname":"nachname"
-         },
-         "order":{
-            "name":"essen",
-            "price":0
-         }
+        "weeknumber": 0,
+        "parameter": {
+          "date": "2019-10-07T13:49:45.780Z",
+          "day": "monday",
+          "name": {
+            "firstname": "vorname",
+            "lastname": "nachname"
+          },
+          "order": {
+            "name": "essen",
+            "price": 0
+          }
+        }
       }
-   ],
-   "moneylog":[
+    ]
+  },
+  "moneylog": {
+    "week": [
       {
-         "date":"2019-10-07T13:49:45.780Z",
-         "name":{
-            "firstname":"vorname",
-            "lastname":"nachname"
-         },
-         "value":0,
-         "oldcredit":0,
-         "credit":0
+        "weeknumber": 0,
+        "parameter": {
+          "date": "2019-10-07T13:49:45.780Z",
+          "day": "monday",
+          "name": {
+            "firstname": "vorname",
+            "lastname": "nachname"
+          },
+          "value": 0,
+          "oldcredit": 0,
+          "credit": 0
+        }
       }
-   ]
+    ]
+  }
 }
 ```
-Der Log ist so aufgebaut das Geld Transaktionen sowie Essensbestellungen in einem gespeichert werden, überall wird das Datum hinzugefügt um schauen zu können wann die Transaktion vollzogen wurde.
+Der Log ist so aufgebaut das Geld Transaktionen sowie Essensbestellungen in einem gespeichert werden. Um leichter die richtige Woche heraussuchen zu können ist ein "weeknumber" Parameter angegeben so kann man z.B. die Kalenderwoche 12 leicht heraussuchen. Überall wird das Datum hinzugefügt um schauen zu können, wann die Transaktion vollzogen wurde.
