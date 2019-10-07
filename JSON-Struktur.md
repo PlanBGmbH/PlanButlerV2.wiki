@@ -38,18 +38,20 @@ Die Struktur ist so aufgebaut das "Day" ein Array ist, wo alle Wochentage einget
     "week": [
       {
         "weeknumber": 0,
-        "parameter": {
-          "date": "2019-10-07T13:49:45.780Z",
-          "day": "monday",
-          "name": {
-            "firstname": "vorname",
-            "lastname": "nachname"
-          },
-          "order": {
-            "name": "essen",
-            "price": 0
+        "parameter": [
+          {
+            "date": "2019-10-07T13:49:45.780Z",
+            "day": "monday",
+            "name": {
+              "firstname": "vorname",
+              "lastname": "nachname"
+            },
+            "order": {
+              "name": "essen",
+              "price": 0
+            }
           }
-        }
+        ]
       }
     ]
   },
@@ -57,17 +59,19 @@ Die Struktur ist so aufgebaut das "Day" ein Array ist, wo alle Wochentage einget
     "week": [
       {
         "weeknumber": 0,
-        "parameter": {
-          "date": "2019-10-07T13:49:45.780Z",
-          "day": "monday",
-          "name": {
-            "firstname": "vorname",
-            "lastname": "nachname"
-          },
-          "value": 0,
-          "oldcredit": 0,
-          "credit": 0
-        }
+        "parameter": [
+          {
+            "date": "2019-10-07T13:49:45.780Z",
+            "day": "monday",
+            "name": {
+              "firstname": "vorname",
+              "lastname": "nachname"
+            },
+            "value": 0,
+            "oldcredit": 0,
+            "credit": 0
+          }
+        ]
       }
     ]
   }
