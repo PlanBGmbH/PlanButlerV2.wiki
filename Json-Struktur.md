@@ -21,7 +21,7 @@
    ]
 }
 ```
-Die Struktur ist so aufgebaut das "Day" ein Array ist, wo alle Wochentage eingetragen werden und "Day" enthält dann das Array "Order". In "Order" steht dann das genaue Datum und Uhrzeit aus Zwecken der Nachverfolgung. Mit dem Namen werden Vorname und Nachname gespeichert.
+Die Struktur ist so aufgebaut das "Day" ein Array ist, wo alle Wochentage eingetragen werden und "Day" enthält dann das Array "Order". In "Order" steht dann das genaue Datum und Uhrzeit aus Zwecken der Nachverfolgung. Mit dem Namen werden Vorname und Nachname gespeichert. Jede Woche wird der Alte Essensplan gelöscht, da Sowieso alles im Log gespeichert wird.
 
 ## Logs
 ```
