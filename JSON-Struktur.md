@@ -1,10 +1,10 @@
 # JSON Speicher
 Benötigt werden JSON Speicher für
-* [] Bestellungen
-* [] Logs
-* [] User (not done yet)
-* [] Essensplan
-* [] Bilder -> base64 json
+* [x] Bestellungen
+* [x] Logs
+* [x] User (not done yet)
+* [x] Essensplan
+* [x] Bilder -> base64 json
 
 ## Bestellungen
 ### Immer eine Woche
