@@ -2,7 +2,8 @@
 Benötigt werden JSON Speicher für
 * Bestellungen
 * Logs
-* Bilder?
+* User (not done yet)
+* Bilder -> base64 json
 
 ## Bestellungen
 ### Immer eine Woche
