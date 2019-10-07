@@ -1,8 +1,8 @@
 # JSON Speicher
 Benötigt werden JSON Speicher für
-* [ ] Bestellungen
-* [ ] Logs
-* [ ] User (not done yet)
+* [x] Bestellungen
+* [x] Logs
+* [ ] User
 * [ ] Essensplan
 * [ ] Bilder -> base64 json
 
