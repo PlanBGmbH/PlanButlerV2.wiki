@@ -8,3 +8,5 @@ Die MVC Applikation ruft das Azure API Management auf, welches eine GET API und 
 **GET OPERATION:** _MVC Application_ --> _Azure API Management_ --> _Blob Storage_
 
 **PUT OPERATIONS:** _MVC Application_ --> _Azure API Management_ --> _Azure ServiceBus Queue_ --> _Azure Functions als Singleton Instanz_ --> _Azure Blob Storage_
+
+## Begründung der Auswahl dieser Infrastruktur und der Services
