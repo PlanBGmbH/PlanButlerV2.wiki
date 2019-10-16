@@ -16,10 +16,7 @@ Benötigt werden JSON Speicher für
       "name": "monday",
       "order": [{
           "date": "2019-10-07T13:17:24.314Z",
-          "name": {
-            "firstname": "vorname",
-            "lastname": "nachname"
-          },
+          "name": "firstname lastname",
           "restaurant": "restaurant",
           "meal": "essen",
           "price": 0
@@ -60,10 +57,7 @@ Für die Overview ist ein "day" Array zuständig für die einzelnen Tage, dieser
           "name": "monday",
           "order": [{
               "date": "2019-10-07T13:17:24.314Z",
-              "name": {
-                "firstname": "vorname",
-                "lastname": "nachname"
-              },
+              "name": "firstname lastname",
               "restaurant": "restaurant",
               "meal": "essen",
               "price": 0,
@@ -85,10 +79,7 @@ Der Orderlog ist immer monatlich gespeichert. Darunter werden immer wöchentlich
   "title": "moneylog",
   "monthnumber": 0,
   "user": [{
-      "name": {
-        "firstname": "vorname",
-        "lastname": "nachname"
-      },
+      "name": "firstname lastname",
       "owe": 0
     }
   ]
