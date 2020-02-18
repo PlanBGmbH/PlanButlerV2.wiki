@@ -11,3 +11,7 @@ All code has to follow the Microsoft Guidelins:
 
 ## StyleCop
 StyleCop has to be used in all projects.
+
+## RESTful Services
+
+[10+ Best Practices for Naming API Endpoints](https://nordicapis.com/10-best-practices-for-naming-api-endpoints/)
