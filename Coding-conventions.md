@@ -14,4 +14,6 @@ StyleCop has to be used in all projects.
 
 ## RESTful Services
 
+[REST Resource Naming Guide](https://restfulapi.net/resource-naming/)
+
 [10+ Best Practices for Naming API Endpoints](https://nordicapis.com/10-best-practices-for-naming-api-endpoints/)
