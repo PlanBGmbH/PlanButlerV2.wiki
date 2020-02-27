@@ -17,3 +17,19 @@ StyleCop has to be used in all projects.
 [REST Resource Naming Guide](https://restfulapi.net/resource-naming/)
 
 [10+ Best Practices for Naming API Endpoints](https://nordicapis.com/10-best-practices-for-naming-api-endpoints/)
+
+## JSON
+
+[Camel case](https://en.wikipedia.org/wiki/Camel_case) has to be used for JSON Documents.
+
+Example:
+
+```JSON
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "postalCode": "12345",
+  "emailAddress": "john.doe@domain.com"
+}
+
+```
