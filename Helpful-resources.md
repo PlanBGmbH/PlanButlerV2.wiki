@@ -19,3 +19,12 @@
 
 [Chocolatey: ServiceBusExplorer](https://chocolatey.org/packages/ServiceBusExplorer)
 
+# Repositories:
+
+## Bot
+
+[GitHub: BotBuilder-Samples](https://github.com/microsoft/BotBuilder-Samples)
+
+## ASP.NET Core MVC
+[GitHub: AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)
+
