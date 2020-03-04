@@ -28,3 +28,11 @@
 ## ASP.NET Core MVC
 [GitHub: AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)
 
+# Documentation
+## Mermaid
+
+Due to the missing integration, the mermaid editor can be used:
+
+[Mermaid Editor](https://mermaid-js.github.io/mermaid-live-editor)
+
+[Mermaid](https://github.com/mermaid-js/mermaid)
