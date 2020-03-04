@@ -35,4 +35,6 @@ Due to the missing integration, the mermaid editor can be used:
 
 [Mermaid Editor](https://mermaid-js.github.io/mermaid-live-editor)
 
-[Mermaid](https://github.com/mermaid-js/mermaid)
+[GitHub: Mermaid](https://github.com/mermaid-js/mermaid)
+
+[Mermaid](https://mermaid-js.github.io/mermaid/#/)
